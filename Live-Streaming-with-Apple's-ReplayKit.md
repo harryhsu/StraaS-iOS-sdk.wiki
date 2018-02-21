@@ -131,8 +131,7 @@ Add the following codes in SampleHandler.m
 ```
 - (void)broadcastStartedWithSetupInfo:(NSDictionary<NSString *,NSObject *> *)setupInfo {
     // User has requested to start the broadcast. Setup info from the UI extension will be supplied.
-
-	self.endpointURL = [NSURL URLWithString:(NSString *)setupInfo[@"endpointURL"]];
+    self.endpointURL = [NSURL URLWithString:(NSString *)setupInfo[@"endpointURL"]];
 
     // Configure video settings
     STSVideoConfiguration * videoConfig = [STSVideoConfiguration new];
@@ -141,12 +140,12 @@ Add the following codes in SampleHandler.m
 
     // Configure audio settings
     STSAudioConfiguration * audioConfig = [STSAudioConfiguration new];
-	audioConfig.sampleRate = STSAudioSampleRate_44100Hz;
-	audioConfig.numOfChannels = 1;
-	audioConfig.replayKitAudioChannels = @[kSTSReplayKitAudioChannelMic, kSTSReplayKitAudioChannelApp];
+    audioConfig.sampleRate = STSAudioSampleRate_44100Hz;
+    audioConfig.numOfChannels = 1;
+    audioConfig.replayKitAudioChannels = @[kSTSReplayKitAudioChannelMic, kSTSReplayKitAudioChannelApp];
     
-	// Start streaming
-	STSRKStreamer * streamer = [STSRKStreamer sharedInstance];
+    // Start streaming
+    STSRKStreamer * streamer = [STSRKStreamer sharedInstance];
     streamer.videoConfig = videoConfig;
     streamer.audioConfig = audioConfig;
     [streamer startStreamingWithURL:endpointURL retryEnabled:YES success:^{
