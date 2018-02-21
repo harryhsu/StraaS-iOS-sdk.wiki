@@ -1,4 +1,3 @@
-# Live Streaming with Apple's ReplayKit
 ## Overview
 ReplayKit Live is newly introduced in iOS 10. Using the ReplayKit framework, users can broadcast their content from apps. Broadcast services need to implement two app extensions. The ***Broadcast UI*** extension provides a user interface which lets users sign into the service and set up a broadcast. The ***Broadcast Upload*** extension receives the video and audio sample buffers and transmits them to the service.
 
