@@ -23,13 +23,13 @@ Adding a Broadcast Upload extension and a Broadcast UI extension provides severa
 
 **Figure 1** Adding Broadcast Upload and Broadcast UI extensions
 
-<img src="replaykit_add_extension_1.png" width="720" hspace="20"/>
+<img src="replaykit_add_extension_1.jpg" width="720" hspace="20"/>
 
 <br />
 
 **Figure 2** Configuring your extension
 
-<img src="replaykit_add_extension_2.png" width="720" hspace="20"/>
+<img src="replaykit_add_extension_2.jpg" width="720" hspace="20"/>
 
 ### Compatible to iOS 10
 
