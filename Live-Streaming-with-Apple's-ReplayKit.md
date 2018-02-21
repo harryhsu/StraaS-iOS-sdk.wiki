@@ -24,6 +24,7 @@ Adding a Broadcast Upload extension and a Broadcast UI extension provides severa
 
 **Figure 1** Adding Broadcast Upload and Broadcast UI extensions
 
+![](replaykit_add_extension_1.png)
 <img src="replaykit_add_extension_1.png" hspace="20"/>
 
 <br />
